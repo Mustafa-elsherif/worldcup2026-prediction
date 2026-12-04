@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.onnx
+*.joblib
+*.pkl
+
+# Node
+node_modules/
+dist/
+build/
+
+# Data
+data/*.csv
+!data/data/
+data/data/
+*.parquet
+
+# IDE
+.vscode/
+.idea/
+*.swp
